@@ -1,0 +1,9 @@
+{
+  "name": "hotel-iot-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel de control Vue para el proyecto Hotel IoT",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
