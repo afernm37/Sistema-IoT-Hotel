@@ -2,7 +2,7 @@
 
 Sistema IoT para la monitorizacion de habitaciones de hotel mediante sensores, broker MQTT, API REST, base de datos MongoDB y un dashboard web en tiempo real.
 
-El proyecto esta pensado como prototipo de Trabajo de Fin de Grado: permite capturar lecturas ambientales, movimiento, eventos de acceso y estados de iluminacion para transformar esos datos en informacion util para el personal del hotel.
+Permite capturar lecturas ambientales, movimiento, eventos de acceso y estados de iluminacion para transformar esos datos en informacion util para el personal del hotel.
 
 ## Que hace
 
