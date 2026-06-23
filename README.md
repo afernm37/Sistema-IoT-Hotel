@@ -4,7 +4,7 @@ Sistema IoT para la monitorizacion de habitaciones de hotel mediante sensores, b
 
 Permite capturar lecturas ambientales, movimiento, eventos de acceso y estados de iluminacion para transformar esos datos en informacion util para el personal del hotel.
 
-## Que hace
+## Funciones
 
 - Monitoriza habitaciones y zonas comunes por planta.
 - Registra temperatura y humedad mediante sensores tipo DHT22.
