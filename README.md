@@ -7,14 +7,14 @@ Permite capturar lecturas ambientales, movimiento, eventos de acceso y estados d
 ## Funciones
 
 - Monitoriza habitaciones y zonas comunes por planta.
-- Registra temperatura y humedad mediante sensores tipo DHT22.
+- Registra temperatura y humedad mediante sensores DHT22.
 - Detecta movimiento con sensores PIR.
 - Gestiona eventos de acceso mediante RFID.
 - Controla estados de luz y puerta.
 - Guarda el historico de lecturas en MongoDB.
 - Muestra un panel operativo con filtros por planta y habitacion.
 - Incluye analitica de tendencias, anomalias, movimiento y estimacion de uso energetico.
-- Permite exportar los datos a CSV para analizarlos en la memoria del TFG.
+- Permite exportar los datos a CSV.
 
 ## Arquitectura
 
@@ -191,17 +191,17 @@ Las lecturas almacenadas tienen una estructura flexible para admitir distintos s
 
 El dashboard incluye dos vistas principales:
 
-- **Operacion:** estado actual por habitacion, ultimas lecturas y eventos MQTT en vivo.
-- **Analitica:** tendencias ambientales, picos de movimiento, estimacion de uso de luz y deteccion de anomalias.
+- **Operacion:** Estado actual por habitacion, últimas lecturas y eventos MQTT en vivo.
+- **Analitica:** Tendencias ambientales, picos de movimiento, estimacion de uso de luz y deteccion de anomalías.
 
-Tambien permite descargar una vista filtrada o el historico cargado en formato CSV.
+También permite descargar una vista filtrada o el historico cargado en formato CSV.
 
 ## Utilidad para un hotel
 
-El objetivo del sistema es convertir lecturas de sensores en decisiones utiles:
+El objetivo del sistema es convertir lecturas de sensores en decisiones útiles:
 
-- Mantenimiento puede detectar habitaciones con posibles problemas de climatizacion.
+- Mantenimiento puede detectar habitaciones con posibles problemas de climatización.
 - Limpieza puede priorizar zonas con actividad reciente.
-- Recepcion puede revisar incidencias de acceso RFID.
-- Gestion energetica puede estudiar patrones de iluminacion y ocupacion.
-- Direccion puede consultar indicadores generales de confort y uso.
+- Recepción puede revisar incidencias de acceso RFID.
+- Gestión energetica puede estudiar patrones de iluminación y ocupación.
+- Dirección puede consultar indicadores generales de confort y uso.
